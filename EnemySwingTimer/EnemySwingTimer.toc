@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Enemy Swing Timer
+## Notes: Shows when each enemy attacking you will swing next, on its nameplate.
+## Version: 3.0.0
+## Category: Combat
+## IconTexture: Interface\Icons\Ability_Warrior_Revenge
+## AddonCompartmentFunc: EnemySwingTimer_OnAddonCompartmentClick
+## OptionalDeps: LibSharedMedia-3.0
+## SavedVariables: EnemySwingTimerDB
+
+EnemySwingTimer.lua
+Bars.lua
+Options.lua
+Diagnostics.lua
